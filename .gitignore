@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.db
+test_*.py
+simple_test.py
+check_*.py
+list_models.py
+models/recommendation_model.pkl
